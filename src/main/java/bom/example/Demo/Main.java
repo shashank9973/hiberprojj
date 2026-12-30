@@ -16,7 +16,7 @@ public class Main {
 //                new ClassPathXmlApplicationContext("beans.xml");
         ApplicationContext context = new AnnotationConfigApplicationContext(AppConfig.class);
         OrderService order = context.getBean(OrderService.class);
-
+        System.out.print("shashank");
 //        OrderService order = context.getBean(OrderService.class);
 //        order.placeOrder();
 
